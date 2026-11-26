@@ -89,24 +89,24 @@ export function Header() {
               <Search className="w-5 h-5" />
             </Link>
 
-            {/* Customer Authentication Links */}
-            <div className="hidden sm:flex items-center space-x-2 text-xs uppercase tracking-wider font-medium text-stone-700">
-              <Link
-                to="/login"
-                className="flex items-center gap-1.5 p-1.5 hover:text-stone-950 transition-colors"
-                title="Customer Sign In"
-              >
-                <User className="w-4 h-4 text-stone-600" />
-                <span>Sign In</span>
-              </Link>
-              <span className="text-stone-300">/</span>
-              <Link
-                to="/signup"
-                className="p-1.5 hover:text-stone-950 transition-colors"
-              >
-                Register
-              </Link>
-            </div>
+            {/*/!* Customer Authentication Links *!/*/}
+            {/*<div className="hidden sm:flex items-center space-x-2 text-xs uppercase tracking-wider font-medium text-stone-700">*/}
+            {/*  <Link*/}
+            {/*    to="/login"*/}
+            {/*    className="flex items-center gap-1.5 p-1.5 hover:text-stone-950 transition-colors"*/}
+            {/*    title="Customer Sign In"*/}
+            {/*  >*/}
+            {/*    <User className="w-4 h-4 text-stone-600" />*/}
+            {/*    <span>Sign In</span>*/}
+            {/*  </Link>*/}
+            {/*  <span className="text-stone-300">/</span>*/}
+            {/*  <Link*/}
+            {/*    to="/signup"*/}
+            {/*    className="p-1.5 hover:text-stone-950 transition-colors"*/}
+            {/*  >*/}
+            {/*    Register*/}
+            {/*  </Link>*/}
+            {/*</div>*/}
 
             {/* Cart Drawer Trigger */}
             <button
