@@ -8,7 +8,7 @@ Features real-time shopping cart synchronization, persistent sessions via local 
 
 
 <div align="center">
-  <a href="https://console.catalyst.zoho.in/baas/60092590338/project/89157000000044364/Development#/slate/app">
+  <a href="https://console.catalyst.zoho.in/baas/60092590338/project/89157000000154002/Development#/slate/app/new?service=github">
     <img
       src="https://img.shields.io/badge/DEPLOY%20WITH-ZOHO%20CATALYST-E42527?style=for-the-badge&logo=zoho&logoColor=white&labelColor=202124"
       alt="Deploy with Zoho Catalyst"
